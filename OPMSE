@@ -1,9 +1,7 @@
 Local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 local kick = [[
-You have been kicked by the script.
-
-Reason: The script is currently under maintenance.
+The script couldn't be used because the developer discontinued development.
 ]]
 if LocalPlayer then
     LocalPlayer:Kick(kick)
